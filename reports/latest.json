@@ -133,5 +133,32 @@
   "score": 77.0,
   "matched": "psycholog*, psychiatr*, neuroscien*, neurowetenschap*, eeg",
   "first_seen": "2026-11-25"
+ },
+ {
+  "uid": "eux:484783",
+  "source": "EURAXESS",
+  "kind": "job",
+  "title": "Doctoral Researcher (LONE-MIND From Social Needs to Neural Signatures: Understanding Childhood Loneliness)",
+  "url": "https://euraxess.ec.europa.eu/jobs/484783",
+  "organisation": "Academic Positions",
+  "country": "Finland",
+  "city": "",
+  "deadline": "20 Dec 2026 - 21:59 (UTC)",
+  "posted": "3 December 2026",
+  "field": "Neurosciences » Other Psychological sciences » Behavioural sciences Psychological sciences » Psychology",
+  "summary": "Doctoral Researcher in Psychology for a fixed-term period of 4 yearsTampere University is a unique, boldly future‑oriented and evolving community, and one of Finland’s most multidisciplinary universities. At Tampere University, technology, health and society come together in a distinctive way. Our...",
+  "summary_fa": "محقق دکترای روانشناسی برای یک دوره معین 4 ساله دانشگاه تامپر یک جامعه منحصر به فرد، متهورانه آینده نگر و در حال تحول و یکی از چند رشته ای ترین دانشگاه فنلاند است. در دانشگاه تامپر، فناوری، سلامت و جامعه به روشی متمایز گرد هم می آیند.",
+  "summary_en": "Doctoral Researcher in Psychology for a fixed-term period of 4 yearsTampere University is a unique, boldly future‑oriented and evolving community, and one of Finland’s most multidisciplinary universities. At Tampere University, technology, health and society come together in a distinctive way..",
+  "title_fa": "",
+  "salary_text": "Not funded by a EU programme",
+  "salary_min_month": 0.0,
+  "salary_max_month": 0.0,
+  "fte": 0.0,
+  "amount_eur_year": 0.0,
+  "amount_max_eur_year": 0.0,
+  "amount_note": "",
+  "score": 82.0,
+  "matched": "psycholog*, neuroscien*, loneliness",
+  "first_seen": "2026-12-03"
  }
 ]
