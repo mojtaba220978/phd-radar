@@ -133,5 +133,32 @@
   "score": 73.4,
   "matched": "neuroscien*, neurowetenschap*, mental health",
   "first_seen": "2026-12-04"
+ },
+ {
+  "uid": "at:366293",
+  "source": "AcademicTransfer",
+  "kind": "job",
+  "title": "Promovendus - Ontrafel de verschillen in het beloop van dementie: Monitoring van cognitie en gedrag",
+  "url": "https://www.academictransfer.com/en/jobs/366293/promovendus-ontrafel-de-verschillen-in-het-beloop-van-dementie-monitoring-van-cognitie-en-gedrag/",
+  "organisation": "Maastricht University",
+  "country": "Netherlands",
+  "city": "Maastricht",
+  "deadline": "2027-01-04",
+  "posted": "2026-12-10",
+  "field": "",
+  "summary": "Welkom bij de Universiteit Maastricht! Help mee de toekomst van diagnostiek en prognostiek te veranderen: bij het Alzheimer Centrum Limburg doe je onderzoek op het snijvlak van neuropsychologie, digitale innovaties, biomarkers en klinische dementiezorg. Promo…",
+  "summary_fa": "به تغییر آینده تشخیص ها و پیش آگهی ها کمک کنید: در مرکز آلزایمر لیمبورگ شما تحقیقاتی را در تقاطع عصب روانشناسی، نوآوری های دیجیتال، نشانگرهای زیستی و مراقبت بالینی زوال عقل انجام می دهید. هدف ما: در مرکز آلزایمر لیمبورگ ما به دنبال یک کاندیدای مشتاق دکترا هستیم که می‌خواهد در پیش‌آگهی‌های بهتر برای اشکال مختلف زوال عقل مشارکت کند.",
+  "summary_en": "Help mee de toekomst van diagnostiek en prognostiek te veranderen: bij het Alzheimer Centrum Limburg doe je onderzoek op het snijvlak van neuropsychologie, digitale innovaties, biomarkers en klinische dementiezorg. Ons doel: Bij het Alzheimer Centrum Limburg zoeken we een enthousiaste promovendus die wil bijdragen aan betere prognoses bij verschillende vormen van dementie.",
+  "title_fa": "",
+  "salary_text": "€3,204–€4,051 gross/month · Temporary · 38 h/week",
+  "salary_min_month": 3204.0,
+  "salary_max_month": 4051.0,
+  "fte": 1.0,
+  "amount_eur_year": 44727.840000000004,
+  "amount_max_eur_year": 56551.96000000001,
+  "amount_note": "شامل ۸٪ حق تعطیلات و ۸٫۳٪ پاداش پایان سال",
+  "score": 73.0,
+  "matched": "psycholog*, neuropsycholog*, psychiatr*, neuroscien*, mental health",
+  "first_seen": "2026-12-11"
  }
 ]
