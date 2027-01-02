@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "uid": "eux:490566",
+  "source": "EURAXESS",
+  "kind": "job",
+  "title": "PhD student position in neuroscience/immunology on Parkinson’s disease at GIGA neuroscience, GIGA institute, University of Liege, Belgium",
+  "url": "https://euraxess.ec.europa.eu/jobs/490566",
+  "organisation": "Giga Institute - University of Liege",
+  "country": "Belgium",
+  "city": "",
+  "deadline": "15 Jan 2027 - 12:00 (Europe/Brussels)",
+  "posted": "28 December 2026",
+  "field": "Neurosciences » Neurobiology",
+  "summary": "We are seeking a highly motivated PhD candidate to join the EU-funded DATAROC project https://cordis.europa.eu/project/id/101291303/en on Parkinson’s disease at University of Liège https://www.giga.uliege.be/cms/c_13768064/en/launch-of-the-european-pro… should have a strong...",
+  "summary_fa": "ما به دنبال یک کاندیدای دکترا با انگیزه بالا برای پیوستن به پروژه DATAROC با بودجه اتحادیه اروپا هستیم https://cordis.europa.eu/project/id/101291303/en در مورد بیماری پارکینسون در دانشگاه لیژ https://www.giga.uliege.be/cms/c_13768064/en-producepean-ofthe-launch.",
+  "summary_en": "We are seeking a highly motivated PhD candidate to join the EU-funded DATAROC project https://cordis.europa.eu/project/id/101291303/en on Parkinson’s disease at University of Liège https://www.giga.uliege.be/cms/c_13768064/en/launch-of-the-european-pro should have a.",
+  "title_fa": "",
+  "salary_text": "Horizon Europe (other)",
+  "salary_min_month": 0.0,
+  "salary_max_month": 0.0,
+  "fte": 0.0,
+  "amount_eur_year": 40800.0,
+  "amount_max_eur_year": 0.0,
+  "amount_note": "نرخ استاندارد MSCA (تخمینی) — رقم دقیق به ضریب کشور بستگی دارد",
+  "score": 58.2,
+  "matched": "neuroscien*",
+  "first_seen": "2026-12-29"
+ }
+]
